@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz da Biodiversidade - Guardiões da Amazônia</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Guardiões da Amazônia</h1>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="biodiversidade.html">Biodiversidade</a></li>
+        <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="participe.html">Participe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Quiz sobre a Biodiversidade</h2>
+      <p>Teste seus conhecimentos sobre a fauna e flora da Amazônia!</p>
+    </section>
+
+    <form id="quizForm">
+      <div class="pergunta">
+        <p>1. Qual é o maior rio da Amazônia?</p>
+        <label><input type="radio" name="q1" value="A"> Rio Amazonas</label><br>
+        <label><input type="radio" name="q1" value="B"> Rio Negro</label><br>
+        <label><input type="radio" name="q1" value="C"> Rio Madeira</label>
+      </div>
+
+      <div class="pergunta">
+        <p>2. Qual desses animais é típico da Amazônia?</p>
+        <label><input type="radio" name="q2" value="A"> Onça-pintada</label><br>
+        <label><input type="radio" name="q2" value="B"> Panda-gigante</label><br>
+        <label><input type="radio" name="q2" value="C"> Canguru</label>
+      </div>
+
+      <div class="pergunta">
+        <p>3. Qual é a principal vegetação da Amazônia?</p>
+        <label><input type="radio" name="q3" value="A"> Cerrado</label><br>
+        <label><input type="radio" name="q3" value="B"> Floresta Tropical</label><br>
+        <label><input type="radio" name="q3" value="C"> Caatinga</label>
+      </div>
+
+      <button type="button" onclick="calcularResultado()">Ver Resultado</button>
+    </form>
+
+    <div id="resultado"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Guardiões da Amazônia</p>
+  </footer>
+
+  <script src="../js/quiz.js"></script>
+</body>
+</html>
